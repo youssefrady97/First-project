@@ -1,0 +1,31 @@
+body {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 60px;
+  font-weight: bold;
+  font-family: Impact, sans-serif;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 20px 40px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px 0;
+}
+
+#quote {
+  font-size: 24px;
+  margin: 20px;
+}
+
+#author {
+  font-size: 22px;
+  font-style: italic;
+}
